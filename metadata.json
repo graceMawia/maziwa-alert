@@ -1,0 +1,6 @@
+{
+  "name": "Maziwa Alert",
+  "description": "Offline-first milk coordination hub reducing dairy spoilage and connecting herders with Kajiado shop managers and local consumers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
